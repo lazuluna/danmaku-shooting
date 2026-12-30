@@ -3,13 +3,13 @@
 東方Projectに影響を受けて制作した、2D弾幕シューティングゲームです。
 3人チームで制作しました。このリポジトリでは、ソースコードのみを公開しています。
 
-- プレイ動画：【https://drive.google.com/file/d/1eI6nNsYwYlcjj1vDKaJLWpXDbzAXg6Em/view?usp=drive_link】
+- プレイ動画：https://drive.google.com/file/d/1eI6nNsYwYlcjj1vDKaJLWpXDbzAXg6Em/view?usp=drive_link
 
 ## 開発環境
 
 | 項目 | 内容 |
 |---|---|
-| エンジン | Unity 【2022.3.25f1】 |
+| エンジン | Unity 2022.3.25f1 |
 | 言語 | C# |
 | 人数 | 3人 |
 | 期間 | 約5か月 |
@@ -63,4 +63,4 @@
 
 - `ClearButtonController.cs`と`RetryButtonController.cs`は処理が同じなので、1つにまとめる。
 - Waveの数が3つに固定されているため、Inspectorから増減できるようにする。
-- 雑魚敵のレパートリーが少ないので、種類を追加しやすいように敵の弾幕の角度や数などもInspectorから変更できるようにする？
+- 雑魚敵のレパートリーが少ないので、種類を追加しやすいように敵の弾幕の角度や数などもInspectorから変更できるようにする
