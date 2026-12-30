@@ -28,14 +28,14 @@ public class ButtonHoverColor : MonoBehaviour,
         buttonText.color = normalColor;
     }
 
-    // Startボタンの制御
+    // ボタンにカーソルが乗ったとき
     public void OnPointerEnter(PointerEventData eventData)
     {
         if (buttonText != null)
             buttonText.color = hoverColor;
     }
 
-    // Quitボタンの制御
+    // ボタンからカーソルが離れたとき
     public void OnPointerExit(PointerEventData eventData)
     {
         if (buttonText != null)
