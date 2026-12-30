@@ -63,3 +63,4 @@
 
 - `ClearButtonController.cs`と`RetryButtonController.cs`は処理が同じなので、1つにまとめる。
 - Waveの数が3つに固定されているため、Inspectorから増減できるようにする。
+- 雑魚敵のレパートリーが少ないので、種類を追加しやすいように敵の弾幕の角度や数などもInspectorから変更できるようにする？
